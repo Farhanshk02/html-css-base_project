@@ -1,0 +1,55 @@
+body{
+    background-color: black;
+    color: white;
+
+#container{
+    #heading{
+        h1{
+        text-align:center;
+        color: red;
+        text-decoration: underline;
+        text-transform: uppercase;
+        }
+    }
+    #content{
+        h1{
+            text-transform: capitalize;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 30px;
+
+        }
+        h2{
+            font-size: 40px;
+            font-weight: bolder;
+         color: pink;
+        }
+        p{
+            color: brown;
+            width: 50%;
+
+        }
+        #icons{
+            a{
+            text-align: center;
+            text-decoration: none;
+            color: blue;
+            }
+        }
+        button{
+            text-transform: capitalize;
+            background-color: palevioletred;
+            text-align: center;
+            width: 250px;
+        }
+
+    }
+    #items{
+    ol{
+        li{
+            color: red;
+            font-size: 40px;
+        }
+    }
+}
+}
+}
